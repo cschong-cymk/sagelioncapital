@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Children AI Camp Recap — Sagelion Journal</title>
+<meta name="description" content="Sagelion's first Children AI Camp wrapped on 10 December 2026. Machine learning, paper dogs, cat-cafe data collection, and storyboarding with young learners.">
+<meta property="og:title" content="Children AI Camp Recap — Sagelion Journal">
+<meta property="og:description" content="Sagelion's first Children AI Camp wrapped on 10 December 2026. Machine learning, paper dogs, cat-cafe data collection, and storyboarding with young learners.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://sagelioncapital.org/journal/children-ai-camp-recap.html">
+<link rel="icon" type="image/png" sizes="32x32" href="/public/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/public/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/public/apple-touch-icon.png">
+<link rel="manifest" href="/public/site.webmanifest">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&family=Atkinson+Hyperlegible:wght@400;700&display=swap');
+
+  :root{
+    --paper: #EDE7D9;
+    --paper-deep: #E3D9C1;
+    --ink: #241F17;
+    --ink-soft: #4A4234;
+    --rule: #C3B692;
+    --rust: #A23B2E;
+    --pine: #3F5745;
+    --mono-mute: #6E6650;
+
+    --font-display: 'Newsreader', Georgia, serif;
+    --font-body: 'Atkinson Hyperlegible', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body{
+    margin:0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.55;
+  }
+  img { max-width:100%; display:block; }
+  video { max-width:100%; display:block; }
+  a { color: var(--rust); }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
+
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+  .rule { border: none; border-top: 1px solid var(--rule); margin: 0; }
+
+  header.site {
+    position: sticky; top: 0; z-index: 20;
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule);
+  }
+  .nav-inner {
+    display:flex; align-items:center; justify-content:space-between;
+    padding: 16px 28px;
+    max-width: 1080px; margin: 0 auto;
+  }
+  .logo {
+    font-family: var(--font-display);
+    font-size: 1.3rem; font-weight: 600;
+    text-decoration:none; color: var(--ink);
+    letter-spacing: 0.01em;
+  }
+  .logo span { color: var(--mono-mute); font-family: var(--font-mono); font-size: 0.62rem; display:block; letter-spacing: 0.08em; margin-top:2px; }
+  nav.links { display:flex; gap: 26px; }
+  nav.links a { color: var(--ink-soft); text-decoration:none; font-size: 0.96rem; }
+  nav.links a:hover { color: var(--rust); }
+  .nav-cta {
+    font-family: var(--font-mono); font-size: 0.85rem;
+    background: var(--ink); color: var(--paper);
+    padding: 9px 16px; text-decoration:none; border-radius: 2px;
+    margin-left: 12px;
+  }
+  .menu-toggle {
+    display:none;
+    background: transparent; border: 1px solid var(--ink);
+    color: var(--ink); font-family: var(--font-mono); font-size: 1rem;
+    padding: 6px 10px; border-radius: 2px; cursor: pointer;
+  }
+  @media (max-width: 760px){
+    .menu-toggle { display:block; }
+    nav.links {
+      display:none;
+      position: absolute; top: 100%; left: 0; right: 0;
+      background: var(--paper); border-bottom: 1px solid var(--rule);
+      flex-direction: column; gap: 0; padding: 8px 0;
+    }
+    nav.links.open { display:flex; }
+    nav.links a { padding: 12px 28px; border-top: 1px solid var(--rule); }
+    nav.links a:first-child { border-top: none; }
+    header.site { position: relative; }
+  }
+
+  section { padding: 64px 0; }
+  section.alt { background: var(--paper-deep); }
+  .section-tag { font-family: var(--font-mono); font-size: 0.76rem; color: var(--rust); margin-bottom: 10px; }
+  .section-tag::before { content: "// "; }
+  h1.page-title {
+    font-family: var(--font-display); font-weight: 500;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.12; margin: 0 0 22px; color: var(--ink); max-width: 26ch;
+  }
+  h2 {
+    font-family: var(--font-display); font-weight: 500;
+    font-size: clamp(1.35rem, 2.4vw, 1.9rem);
+    margin: 0 0 20px; max-width: 34ch; color: var(--ink);
+  }
+  h3 {
+    font-family: var(--font-display); font-weight: 500;
+    font-size: 1.25rem; margin: 0 0 10px; color: var(--ink);
+  }
+  p.lead {
+    font-size: 1.1rem; color: var(--ink-soft); max-width: 58ch; margin: 0 0 28px;
+  }
+  p { max-width: 64ch; }
+  ul, ol { padding-left: 22px; margin: 0 0 22px; color: var(--ink-soft); }
+
+  .article-meta { font-family: var(--font-mono); font-size: 0.85rem; color: var(--mono-mute); margin-bottom: 14px; }
+  .article-meta .tag { color: var(--rust); border: 1px solid var(--rule); padding: 2px 6px; margin-right: 8px; }
+  .article-body { max-width: 720px; }
+  .article-hero-img { width: 100%; border-radius: 4px; margin-bottom: 28px; }
+  .article-inline-img { width: 100%; border-radius: 4px; margin: 28px 0; }
+  .article-video { width: 100%; border-radius: 4px; margin: 28px 0; border: 1px solid var(--rule); }
+  .cta-row { margin-top: 36px; }
+  .btn {
+    display:inline-block; font-family: var(--font-mono); font-size: 0.9rem;
+    padding: 10px 18px; text-decoration:none; border-radius: 2px; border: 1px solid var(--ink);
+  }
+  .btn-secondary { background: transparent; color: var(--ink); }
+  .btn-secondary:hover { background: var(--ink); color: var(--paper); }
+
+  footer { padding: 50px 0 36px; border-top: 1px solid var(--rule); }
+  footer .foot-grid { display:flex; justify-content:space-between; flex-wrap:wrap; gap: 20px; align-items:flex-end; }
+  footer .fine { font-family: var(--font-mono); font-size: 0.78rem; color: var(--mono-mute); }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="nav-inner">
+    <a class="logo" href="/">Sagelion<span>AI EDUCATION &amp; ART STUDIO — SINGAPORE</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" onclick="document.querySelector('nav.links').classList.toggle('open'); this.setAttribute('aria-expanded', document.querySelector('nav.links').classList.contains('open')); this.textContent = document.querySelector('nav.links').classList.contains('open') ? '✕' : '☰';">☰</button>
+    <nav class="links">
+      <a href="/mission.html">Mission</a>
+      <a href="/for-pmets.html">For PMETs</a>
+      <a href="/programmes.html">Programmes</a>
+      <a href="/catalogue.html">Catalogue</a>
+      <a href="/exhibition.html">Exhibition</a>
+      <a href="/studio.html">Studio</a>
+      <a href="/journal.html">Journal</a>
+      <a href="/leadership.html">Leadership</a>
+      <a href="/#support">Support</a>
+    </nav>
+    <a class="nav-cta" href="/#support">Fund a seat →</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <p class="article-meta"><span class="tag">Recap</span> 10 December 2026 · Singapore</p>
+    <h1 class="page-title">Children AI Camp: paper dogs, cat data, and first lightbulbs.</h1>
+    <p class="lead">Our first 3-day Children AI Camp is done. Primary schoolers learned machine learning by doing it: classifying, predicting, storyboarding, and collecting real data — including a trip to a cat cafe.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="article-body">
+      <img class="article-hero-img" src="/assets/children-ai-camp-paper-dog-showcase.jpg" alt="A camp participant and facilitator showing the large paper dog built during the Children AI Camp">
+      <p>The camp ran <strong>8–10 December 2026</strong> at Staytion Lifestyle Centre, Dhoby Ghaut. By the end of day three, the room had shifted: children were arguing not about who was right, but about what counted as good evidence. That is the sound we were hoping for.</p>
+
+      <h2>Machine learning, taught by hand</h2>
+      <p>We started with the basics: what is a model, what is data, and why a machine can only ever be as good as the examples we give it. The children worked through <strong>classification</strong> — is this sound high or low? Is this picture a cat or a dog? — and then <strong>regression</strong>, where the question became how much, not which one.</p>
+      <p>We kept the tools simple and the thinking visible. Every prediction came with a conversation: what did the model see, what did it miss, and what would change its mind?</p>
+
+      <h2>Analog first: the paper pet dog</h2>
+      <p>A highlight of the camp was the paper pet dog. Each child built their own cardboard dog, gave it a personality, and used it as the subject for a storyboard. The craft forced them to slow down and decide what mattered: pose, expression, setting, sequence. Only then did we introduce AI storyboarding tools.</p>
+      <p>The dog became a shared character across the room. Some were shy, some were heroic, one looked suspiciously like a camp facilitator. By day three, the dogs had starred in short stories that mixed hand-drawn frames with AI-generated panels.</p>
+
+      <video class="article-video" controls poster="/assets/children-ai-camp-paper-dog-showcase.jpg">
+        <source src="/assets/children-ai-camp-recap.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+
+      <h2>Data collection in the wild: the cat cafe</h2>
+      <p>The centrepiece of day two was a visit to a cat cafe. The children collected observations — breed guesses, behaviour notes, movement patterns — then brought the data back and used it to train and test classifiers.</p>
+      <p>It was the perfect field site: unpredictable subjects, noisy data, and the immediate realisation that "sleeping" and "ignoring you" are two different labels that look very similar. The best moments came when a child noticed the model had learned the background blanket instead of the cat.</p>
+
+      <h2>Storyboarding and the Mandarin thread</h2>
+      <p>On day three we tied the strands together. The children built out storyboards that included their paper dogs, their cat-cafe observations, and short Mandarin-language captions. The goal was not fluent output from the AI; it was for each child to see how a generative tool could be directed by a human plan.</p>
+
+      <h2>What we learned</h2>
+      <p>The camp confirmed something we suspected: young learners do not need simplified ideas. They need concrete starting points. A paper dog, a cat cafe, a sound they made themselves — these anchors let them hold quite abstract concepts in their hands.</p>
+      <p>Screen time stayed low, safety rules held, and the children left asking harder questions than when they arrived. We will run it again.</p>
+
+      <p>See more moments from the camp on <a href="https://www.tiktok.com/@linyanio/photo/7707609344602328372" target="_blank" rel="noopener">TikTok</a>.</p>
+
+      <div class="cta-row">
+        <a class="btn btn-secondary" href="/journal.html">← Back to journal</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <hr class="rule" style="margin-bottom:28px;">
+    <div class="foot-grid">
+      <div>
+        <div class="logo" style="margin-bottom:6px;">Sagelion</div>
+        <div class="fine">AI-inspired art, education, and events — SageLion Capital Ltd.</div>
+      </div>
+      <div class="fine">Crafted with care in Singapore</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
