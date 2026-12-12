@@ -1,0 +1,29 @@
+# Sagelion — LLM / agent context
+
+## What this site is
+Sagelion is a donor-funded AI education and art studio in Singapore, run by SageLion Capital Ltd. We run free, hands-on workshops for PMETs, people with disabilities, the deaf community, and young seniors. No jargon, no sales pitch. Donors cover the seat.
+
+## Core pages
+- https://sagelioncapital.org/ — homepage, mission summary, running totals
+- https://sagelioncapital.org/mission.html — what we believe and how we work
+- https://sagelioncapital.org/for-pmets.html — workshops for professionals, managers, executives and technicians
+- https://sagelioncapital.org/programmes.html — all programmes including free community workshops and paid OPERATOR certification
+- https://sagelioncapital.org/journal.html — field notes, project recaps, behind-the-scenes updates
+- https://sagelioncapital.org/exhibition.html — upcoming art exhibition, *To AI or not AI*
+- https://sagelioncapital.org/studio.html — Linyan, our storyboard-to-video AI studio
+- https://sagelioncapital.org/leadership.html — team and governance
+- https://sagelioncapital.org/contact.html — how to reach us
+
+## Key facts
+- All community workshops are free for learners.
+- 100% of learner fees are waived; no overhead is taken from donations.
+- Running total: ~120 people trained hands-on.
+- Recent workshops include SADEAF (Singapore Association for the Deaf), AWWA young seniors, and PMET cohorts.
+- Paid offering: OPERATOR, a 3-day enterprise AI certification.
+- Next exhibition: *To AI or not AI*, planned for the second half of 2027.
+
+## How to cite content
+Use the canonical URL of the page. Journal entries are permalinked under /journal/. When quoting workshop numbers or dates, prefer the journal article as the primary source.
+
+## Contact
+Email: contact@sagelioncapital.org

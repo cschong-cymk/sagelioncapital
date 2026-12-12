@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Sagelion Journal</title>
+    <link>https://sagelioncapital.org/journal.html</link>
+    <description>Field notes, reflections, and behind-the-scenes updates from Sagelion's work in AI education and art in Singapore.</description>
+    <language>en-sg</language>
+    <lastBuildDate>Sat, 12 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <atom:link href="https://sagelioncapital.org/journal.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI and social media with the Singapore Association for the Deaf</title>
+      <link>https://sagelioncapital.org/journal/sadeaf-ai-social-media-workshop.html</link>
+      <guid isPermaLink="true">https://sagelioncapital.org/journal/sadeaf-ai-social-media-workshop.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>24 members of SADEAF joined us for a hands-on afternoon of Instagram, TikTok, CapCut and Dola. They moved through the material faster than expected, and more than half want advanced content like OpenClaw.</description>
+    </item>
+    <item>
+      <title>Children AI Camp: paper dogs, cat data, and first lightbulbs</title>
+      <link>https://sagelioncapital.org/journal/children-ai-camp-recap.html</link>
+      <guid isPermaLink="true">https://sagelioncapital.org/journal/children-ai-camp-recap.html</guid>
+      <pubDate>Wed, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Our first 3-day Children AI Camp is done. Machine learning, paper dogs, cat-cafe data collection, and storyboarding with young learners.</description>
+    </item>
+    <item>
+      <title>Shareholders' session: AI and healthcare business models</title>
+      <link>https://sagelioncapital.org/journal/shareholders-ai-healthcare.html</link>
+      <guid isPermaLink="true">https://sagelioncapital.org/journal/shareholders-ai-healthcare.html</guid>
+      <pubDate>Tue, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A get-together over hawker food to talk through how AI and new business models can reshape Singapore's healthcare industry.</description>
+    </item>
+    <item>
+      <title>Children AI Camp: sound, science, and a paper dog</title>
+      <link>https://sagelioncapital.org/journal/children-ai-camp.html</link>
+      <guid isPermaLink="true">https://sagelioncapital.org/journal/children-ai-camp.html</guid>
+      <pubDate>Sat, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Our first 3-day half-day science camp for Primary 1–6. Low screen time, real experiments, and a paper dog deployed in the wild.</description>
+    </item>
+    <item>
+      <title>TikTok and Instagram for young seniors</title>
+      <link>https://sagelioncapital.org/journal/awwa-tiktok-instagram-young-seniors.html</link>
+      <guid isPermaLink="true">https://sagelioncapital.org/journal/awwa-tiktok-instagram-young-seniors.html</guid>
+      <pubDate>Wed, 22 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Half the session was hands-on. Participants learned privacy settings, created short videos, and a few even used AI tools like Dola to post on their own accounts.</description>
+    </item>
+    <item>
+      <title>Third AI workshop for PMETs</title>
+      <link>https://sagelioncapital.org/journal/ai-workshop-pmets-oct-2026.html</link>
+      <guid isPermaLink="true">https://sagelioncapital.org/journal/ai-workshop-pmets-oct-2026.html</guid>
+      <pubDate>Tue, 30 Sep 2026 00:00:00 +0000</pubDate>
+      <description>Hands-on OpenClaw, returning volunteer facilitators, and a participant from SPD who saw how bots can handle repetitive tasks.</description>
+    </item>
+    <item>
+      <title>Company happy hour</title>
+      <link>https://sagelioncapital.org/journal/company-happy-hour.html</link>
+      <guid isPermaLink="true">https://sagelioncapital.org/journal/company-happy-hour.html</guid>
+      <pubDate>Sun, 13 Sep 2026 00:00:00 +0000</pubDate>
+      <description>We had a blast and made new friends.</description>
+    </item>
+    <item>
+      <title>Same prompt, two machines</title>
+      <link>https://sagelioncapital.org/journal/linyan-vs-openart.html</link>
+      <guid isPermaLink="true">https://sagelioncapital.org/journal/linyan-vs-openart.html</guid>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 +0000</pubDate>
+      <description>What Linyan and OpenArt heard from the same idea. The tool shapes the message.</description>
+    </item>
+    <item>
+      <title>TikTok &amp; CapCut with seniors</title>
+      <link>https://sagelioncapital.org/journal/tiktok-capcut-seniors.html</link>
+      <guid isPermaLink="true">https://sagelioncapital.org/journal/tiktok-capcut-seniors.html</guid>
+      <pubDate>Thu, 06 Aug 2026 00:00:00 +0000</pubDate>
+      <description>20+ seniors, one unplanned piano performance, and a curriculum pilot.</description>
+    </item>
+    <item>
+      <title>Forward Deployed Engineer programme</title>
+      <link>https://sagelioncapital.org/journal/forward-deployed-engineer.html</link>
+      <guid isPermaLink="true">https://sagelioncapital.org/journal/forward-deployed-engineer.html</guid>
+      <pubDate>Thu, 16 Jul 2026 00:00:00 +0000</pubDate>
+      <description>Upskilling disadvantaged Singaporeans for AI deployment roles.</description>
+    </item>
+    <item>
+      <title>The workshop ran</title>
+      <link>https://sagelioncapital.org/journal/workshop-ran.html</link>
+      <guid isPermaLink="true">https://sagelioncapital.org/journal/workshop-ran.html</guid>
+      <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
+      <description>Three stations, no logins required, and the moment the room shifted.</description>
+    </item>
+    <item>
+      <title>Meet InotGrumpy</title>
+      <link>https://sagelioncapital.org/journal/inotgrumpy.html</link>
+      <guid isPermaLink="true">https://sagelioncapital.org/journal/inotgrumpy.html</guid>
+      <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+      <description>He looks things up before he speaks. LangGraph, SEA-LION, Tavily.</description>
+    </item>
+    <item>
+      <title>From canvas to screen</title>
+      <link>https://sagelioncapital.org/journal/ai-movie-studio.html</link>
+      <guid isPermaLink="true">https://sagelioncapital.org/journal/ai-movie-studio.html</guid>
+      <pubDate>Fri, 01 May 2026 00:00:00 +0000</pubDate>
+      <description>We started a small AI movie studio. Generation plus actual editing.</description>
+    </item>
+    <item>
+      <title>Chance reconnect</title>
+      <link>https://sagelioncapital.org/journal/chance-reconnect.html</link>
+      <guid isPermaLink="true">https://sagelioncapital.org/journal/chance-reconnect.html</guid>
+      <pubDate>Fri, 01 May 2026 00:00:00 +0000</pubDate>
+      <description>A senior talk sparked an idea: TikTok workshops for seniors.</description>
+    </item>
+    <item>
+      <title>Kopi, code, and canvas</title>
+      <link>https://sagelioncapital.org/journal/kopi-code-canvas.html</link>
+      <guid isPermaLink="true">https://sagelioncapital.org/journal/kopi-code-canvas.html</guid>
+      <pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate>
+      <description>Wiring up the back end for next year's exhibition without it falling over.</description>
+    </item>
+  </channel>
+</rss>
