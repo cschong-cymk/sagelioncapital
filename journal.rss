@@ -5,8 +5,15 @@
     <link>https://sagelioncapital.org/journal.html</link>
     <description>Field notes, reflections, and behind-the-scenes updates from Sagelion's work in AI education and art in Singapore.</description>
     <language>en-sg</language>
-    <lastBuildDate>Sat, 12 Dec 2026 16:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 18 Dec 2026 02:00:00 +0000</lastBuildDate>
     <atom:link href="https://sagelioncapital.org/journal.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Keeping Linyan honest: a field note on maintenance</title>
+      <link>https://sagelioncapital.org/journal/keeping-linyan-honest.html</link>
+      <guid isPermaLink="true">https://sagelioncapital.org/journal/keeping-linyan-honest.html</guid>
+      <pubDate>Thu, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Linyan went quiet last week and we caught it by watching an output, not a dashboard. Why we now check the service on a rhythm — real videos, real logs, confirmed defaults.</description>
+    </item>
     <item>
       <title>AI and social media with the Singapore Association for the Deaf</title>
       <link>https://sagelioncapital.org/journal/sadeaf-ai-social-media-workshop.html</link>
