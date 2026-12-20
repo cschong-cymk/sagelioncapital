@@ -5,8 +5,15 @@
     <link>https://sagelioncapital.org/journal.html</link>
     <description>Field notes, reflections, and behind-the-scenes updates from Sagelion's work in AI education and art in Singapore.</description>
     <language>en-sg</language>
-    <lastBuildDate>Sun, 20 Dec 2026 11:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:20:00 +0000</lastBuildDate>
     <atom:link href="https://sagelioncapital.org/journal.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Stress, explained by a stickman</title>
+      <link>https://sagelioncapital.org/journal/stickman-stress-video.html</link>
+      <guid isPermaLink="true">https://sagelioncapital.org/journal/stickman-stress-video.html</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We typed one line into a stickman explainer generator and got a 42-second film — script, storyboard and a marker-drawn philosopher included.</description>
+    </item>
     <item>
       <title>Same prompt, three machines</title>
       <link>https://sagelioncapital.org/journal/same-prompt-three-machines.html</link>
