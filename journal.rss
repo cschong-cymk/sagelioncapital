@@ -5,8 +5,15 @@
     <link>https://sagelioncapital.org/journal.html</link>
     <description>Field notes, reflections, and behind-the-scenes updates from Sagelion's work in AI education and art in Singapore.</description>
     <language>en-sg</language>
-    <lastBuildDate>Thu, 18 Dec 2026 02:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:00:00 +0000</lastBuildDate>
     <atom:link href="https://sagelioncapital.org/journal.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Same prompt, three machines</title>
+      <link>https://sagelioncapital.org/journal/same-prompt-three-machines.html</link>
+      <guid isPermaLink="true">https://sagelioncapital.org/journal/same-prompt-three-machines.html</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>One line — a wolf chasing a road runner down Orchard Road — and three very different films from Linyan, OpenArt and Gemini. The tool shapes the message.</description>
+    </item>
     <item>
       <title>Keeping Linyan honest: a field note on maintenance</title>
       <link>https://sagelioncapital.org/journal/keeping-linyan-honest.html</link>
