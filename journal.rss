@@ -5,8 +5,15 @@
     <link>https://sagelioncapital.org/journal.html</link>
     <description>Field notes, reflections, and behind-the-scenes updates from Sagelion's work in AI education and art in Singapore.</description>
     <language>en-sg</language>
-    <lastBuildDate>Sun, 20 Dec 2026 11:40:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:45:00 +0000</lastBuildDate>
     <atom:link href="https://sagelioncapital.org/journal.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Pretty, but useless: when the film loses the story</title>
+      <link>https://sagelioncapital.org/journal/stickman-beats-the-film.html</link>
+      <guid isPermaLink="true">https://sagelioncapital.org/journal/stickman-beats-the-film.html</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>We re-rendered a 42-second stickman explainer as a high-resolution film. It looked great — and said nothing. Why clarity beat resolution.</description>
+    </item>
     <item>
       <title>One portrait, one machine: the street-style test</title>
       <link>https://sagelioncapital.org/journal/street-portrait-generator.html</link>
