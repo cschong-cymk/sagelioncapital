@@ -1,8 +1,8 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sagelion — Steady yourself. Stay safe. Learn the tools.</title>
 <meta name="description" content="A donor-funded AI education and art studio in Singapore. Free hands-on workshops for PMETs, the deaf community, people with disabilities, and young seniors.">
 <link rel="canonical" href="https://sagelioncapital.org/">
@@ -38,429 +38,130 @@
   ]
 }
 </script>
+
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&family=Atkinson+Hyperlegible:wght@400;700&display=swap');
+:root{color-scheme:light;--bg:#fff;--alt:#f3f4f3;--ink:#17211f;--mute:#55615e;--line:#d5dad8;--a:#1f4a40;--b:#6f8d84;--c:#bccbc6}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#111715;--alt:#19211f;--ink:#e8ecea;--mute:#a5b1ad;--line:#333f3b;--a:#8db8aa;--b:#5f7f75;--c:#3c524c}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Figtree",system-ui,sans-serif}
+h1,h2,h3{font-weight:600;font-family:"Figtree",system-ui,sans-serif;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(2.3rem,4.5vw,3.5rem);letter-spacing:-.02em;max-width:14ch}
+h2{font-size:clamp(1.6rem,3vw,2.1rem)}h3{font-size:1.25rem}
+p{margin:0 0 1em;max-width:62ch}a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+img{max-width:100%;display:block}
+.w{max-width:1120px;margin:auto;padding:0 22px}
+section{padding:72px 0}.alt{background:var(--alt)}
+nav{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding-top:18px;padding-bottom:18px}
+nav a{text-decoration:none}nav .logo{font-weight:700;font-size:1.3rem;margin-right:auto}
+.btn{display:inline-block;background:var(--ink);color:var(--bg);padding:12px 22px;border-radius:2px;text-decoration:none;font-weight:700}
+.hero{min-height:min(78vh,680px);display:flex;align-items:flex-end;color:#fff;background:linear-gradient(to top,rgba(8,20,17,.9),rgba(8,20,17,.35)),url(https://sagelioncapital.org/assets/hero-new-1.jpg) center/cover #17332d}
+.hero .w{width:100%;padding-top:120px;padding-bottom:56px}.hero .btn{background:#fff;color:#14201d}
+.mission{text-align:center}.mission h2{max-width:22ch;margin:auto;font-size:clamp(2rem,4.5vw,3.2rem)}
+.paths .w{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-bottom:72px}
+.paths a{background:var(--alt);border-top:4px solid var(--a);padding:28px;text-decoration:none}.paths p{margin:0;color:var(--mute)}.paths a:hover h3{text-decoration:underline}
+.band{background:#14332c;color:#fff;padding:48px 0}.band .stats{justify-content:space-around;margin:0;text-align:center}.band b{font-size:3.6rem}
 
-  :root{
-    --paper: #EDE7D9;
-    --paper-deep: #E3D9C1;
-    --ink: #241F17;
-    --ink-soft: #4A4234;
-    --rule: #C3B692;
-    --rust: #A23B2E;
-    --pine: #3F5745;
-    --mono-mute: #6E6650;
-
-    --font-display: 'Newsreader', Georgia, serif;
-    --font-body: 'Atkinson Hyperlegible', -apple-system, BlinkMacSystemFont, sans-serif;
-    --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
-  }
-
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body{
-    margin:0;
-    background: var(--paper);
-    color: var(--ink);
-    font-family: var(--font-body);
-    font-size: 17px;
-    line-height: 1.55;
-  }
-  img { max-width:100%; display:block; }
-  a { color: var(--rust); }
-  a:focus-visible, button:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
-
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
-  .rule { border: none; border-top: 1px solid var(--rule); margin: 0; }
-
-  /* ---------- NAV ---------- */
-  header.site {
-    position: sticky; top: 0; z-index: 20;
-    background: var(--paper);
-    border-bottom: 1px solid var(--rule);
-  }
-  .nav-inner {
-    display:flex; align-items:center; justify-content:space-between;
-    padding: 16px 28px;
-    max-width: 1080px; margin: 0 auto;
-  }
-  .logo {
-    font-family: var(--font-display);
-    font-size: 1.3rem; font-weight: 600;
-    text-decoration:none; color: var(--ink);
-    letter-spacing: 0.01em;
-  }
-  .logo span { color: var(--mono-mute); font-family: var(--font-mono); font-size: 0.62rem; display:block; letter-spacing: 0.08em; margin-top:2px; }
-  nav.links { display:flex; gap: 26px; }
-  nav.links a { color: var(--ink-soft); text-decoration:none; font-size: 0.96rem; }
-  nav.links a:hover { color: var(--rust); }
-  .nav-cta {
-    font-family: var(--font-mono); font-size: 0.85rem;
-    background: var(--ink); color: var(--paper);
-    padding: 9px 16px; text-decoration:none; border-radius: 2px;
-  }
-  @media (max-width: 760px){ nav.links{ display:none; } }
-
-  /* ---------- HERO ---------- */
-  .hero { padding: 76px 0 56px; }
-  .hero-grid { display:grid; grid-template-columns: 1.25fr 0.85fr; gap: 56px; align-items:start; }
-  .kicker { font-family: var(--font-mono); font-size: 0.78rem; color: var(--mono-mute); margin-bottom: 18px; }
-  .kicker::before { content: "// "; }
-  h1.headline {
-    font-family: var(--font-display); font-weight: 500;
-    font-size: clamp(2.1rem, 4.4vw, 3.35rem);
-    line-height: 1.12; margin: 0 0 22px; color: var(--ink);
-  }
-  .hero p.lede { font-size: 1.12rem; color: var(--ink-soft); max-width: 46ch; margin: 0 0 30px; }
-  .cta-row { display:flex; gap: 14px; flex-wrap:wrap; }
-  .btn { font-family: var(--font-body); font-weight: 700; text-decoration:none; padding: 13px 22px; border-radius: 2px; font-size: 0.97rem; display:inline-block; }
-  .btn-primary { background: var(--rust); color: var(--paper); }
-  .btn-secondary { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
-
-  /* receipt-style stat card */
-  .receipt {
-    background: var(--paper-deep);
-    border: 1px solid var(--rule);
-    padding: 26px 24px;
-    transform: rotate(-0.6deg);
-    box-shadow: 3px 4px 0 rgba(36,31,23,0.06);
-  }
-  .receipt-head { font-family: var(--font-mono); font-size: 0.72rem; color: var(--mono-mute); border-bottom: 1px dashed var(--rule); padding-bottom: 12px; margin-bottom: 6px; }
-  .ledger-row { display:flex; justify-content:space-between; align-items:baseline; padding: 11px 0; border-bottom: 1px solid var(--rule); }
-  .ledger-row:last-child { border-bottom: none; }
-  .ledger-row .label { font-size: 0.92rem; color: var(--ink-soft); }
-  .ledger-row .figure { font-family: var(--font-mono); font-size: 1rem; color: var(--pine); font-weight: 500; }
-
-  /* ---------- SECTION HEADERS ---------- */
-  section { padding: 64px 0; }
-  section.alt { background: var(--paper-deep); }
-  .section-tag { font-family: var(--font-mono); font-size: 0.76rem; color: var(--rust); margin-bottom: 10px; }
-  h2 { font-family: var(--font-display); font-weight: 500; font-size: clamp(1.5rem, 2.8vw, 2.1rem); margin: 0 0 28px; max-width: 30ch; color: var(--ink); }
-
-  /* mission ledger rows */
-  .mission-ledger .ledger-row { padding: 22px 0; }
-  .mission-ledger .label { font-family: var(--font-display); font-size: 1.15rem; color: var(--ink); display:block; }
-  .mission-ledger .note { color: var(--ink-soft); font-size: 0.94rem; display:block; margin-top: 4px; max-width: 52ch; }
-  .mission-ledger .figure { font-size: 0.8rem; align-self: flex-start; padding-top: 4px; }
-
-  /* programmes */
-  .prog-grid { display:grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--rule); border:1px solid var(--rule); }
-  .prog-card { background: var(--paper); padding: 26px; }
-  .prog-card .mark { font-family: var(--font-mono); color: var(--rust); font-size: 0.9rem; }
-  .prog-card h3 { font-family: var(--font-display); font-weight: 500; font-size: 1.25rem; margin: 10px 0 8px; }
-  .prog-card p { color: var(--ink-soft); font-size: 0.95rem; margin:0; }
-  @media (max-width: 760px){ .prog-grid{ grid-template-columns: 1fr; } .hero-grid{ grid-template-columns: 1fr; } }
-
-  /* catalogue */
-  .cat-table { width:100%; border-collapse: collapse; }
-  .cat-table th { text-align:left; font-family: var(--font-mono); font-size: 0.72rem; color: var(--mono-mute); font-weight:400; padding: 0 0 10px; border-bottom: 1px solid var(--ink); }
-  .cat-table td { padding: 16px 0; border-bottom: 1px solid var(--rule); vertical-align: middle; }
-  .cat-thumb { width:64px; height:64px; object-fit:cover; border: 1px solid var(--rule); }
-  .cat-no { font-family: var(--font-mono); color: var(--mono-mute); font-size:0.85rem; }
-  .cat-title { font-family: var(--font-display); font-size: 1.05rem; }
-  .cat-meta { color: var(--ink-soft); font-size: 0.86rem; }
-  .cat-table tr:hover td { background: var(--paper-deep); }
-
-  /* donation ledger */
-  .fund-table { width:100%; border-collapse: collapse; margin-bottom: 40px; }
-  .fund-table td { padding: 10px 0; }
-  .fund-bar-row td:first-child { width: 140px; font-family: var(--font-mono); font-size: 0.88rem; color: var(--pine); }
-  .fund-bar-track { background: var(--paper); border: 1px solid var(--rule); height: 10px; position:relative; }
-  .fund-bar-fill { position:absolute; left:0; top:0; bottom:0; background: var(--pine); }
-  .fund-bar-row td:last-child { width: 220px; padding-left: 16px; color: var(--ink-soft); font-size: 0.88rem; }
-
-  .tier-grid { display:grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
-  .tier-card { border: 1px solid var(--ink); padding: 22px; background: var(--paper); }
-  .tier-card .amt { font-family: var(--font-mono); font-size: 1.3rem; color: var(--rust); }
-  .tier-card h4 { font-family: var(--font-display); font-weight:500; margin: 6px 0 8px; font-size:1.1rem; }
-  .tier-card p { font-size: 0.9rem; color: var(--ink-soft); margin: 0 0 16px; }
-  @media (max-width:760px){ .tier-grid{ grid-template-columns:1fr; } }
-
-  /* journal */
-  .journal-list { display:flex; flex-direction:column; }
-  .journal-item { display:grid; grid-template-columns: 110px 1fr; gap: 20px; padding: 22px 0; border-bottom: 1px solid var(--rule); }
-  .journal-item .date { font-family: var(--font-mono); font-size: 0.78rem; color: var(--mono-mute); padding-top: 4px; }
-  .journal-item h3 { font-family: var(--font-display); font-weight:500; font-size: 1.15rem; margin: 0 0 6px; }
-  .journal-item p { color: var(--ink-soft); font-size: 0.93rem; margin:0; max-width: 62ch; }
-
-  footer { padding: 50px 0 36px; border-top: 1px solid var(--rule); }
-  footer .foot-grid { display:flex; justify-content:space-between; flex-wrap:wrap; gap: 20px; align-items:flex-end; }
-  footer .fine { font-family: var(--font-mono); font-size: 0.78rem; color: var(--mono-mute); }
-
-  .strip { background: var(--ink); color: var(--paper); font-size: 0.9rem; }
-  .strip .wrap { padding-top:9px; padding-bottom:9px; display:flex; gap:10px; flex-wrap:wrap; align-items:baseline; justify-content:center; text-align:center; }
-  .strip b { font-family: var(--font-mono); font-weight:500; font-size:0.78rem; color:#E7B9A8; }
-  .strip a { color: var(--paper); }
-  .next { padding: 36px 0; border-bottom:1px solid var(--rule); }
-  .next-card { display:flex; gap:28px; align-items:center; justify-content:space-between; flex-wrap:wrap; background: var(--paper-deep); border:1px solid var(--rule); padding: 22px 26px; }
-  .next-card .when { font-family: var(--font-mono); color: var(--rust); font-size:0.85rem; margin-bottom:4px; }
-  .next-card h3 { font-family: var(--font-display); font-weight:500; font-size:1.35rem; margin:0 0 4px; }
-  .next-card p { margin:0; color:var(--ink-soft); font-size:0.94rem; }
-  .quote { font-family: var(--font-display); font-style: italic; font-size: clamp(1.8rem, 3.6vw, 2.6rem); line-height:1.2; margin: 0 0 18px; max-width: 22ch; }
-  .also { margin-top: 22px; color: var(--ink-soft); font-size: 0.95rem; max-width: 70ch; }
-
-  /* nav tweaks */
-  nav.links { align-items:center; }
-  details.about { position:relative; }
-  details.about summary { list-style:none; cursor:pointer; color: var(--ink-soft); font-size:0.96rem; }
-  details.about summary::-webkit-details-marker { display:none; }
-  details.about summary::after { content:" ▾"; font-size:0.75rem; }
-  details.about .menu { position:absolute; right:0; top:calc(100% + 10px); background:var(--paper); border:1px solid var(--rule); padding:8px 0; min-width:150px; box-shadow:3px 4px 0 rgba(36,31,23,0.06); }
-  details.about .menu a { display:block; padding:8px 16px; }
-  @media (max-width: 760px){
-    .nav-inner{ flex-wrap:wrap; gap:10px; }
-    nav.links{ display:flex; order:3; width:100%; overflow-x:auto; gap:18px; padding-bottom:4px; }
-    details.about .menu{ left:0; right:auto; }
-  }
-  .strip { background: var(--ink); color: var(--paper); font-size: 0.9rem; }
-  .strip .wrap { padding-top:9px; padding-bottom:9px; display:flex; gap:10px; flex-wrap:wrap; align-items:baseline; justify-content:center; text-align:center; }
-  .strip b { font-family: var(--font-mono); font-weight:500; font-size:0.78rem; color:#E7B9A8; }
-  .strip a { color: var(--paper); }
-  .photo { margin:0; border:1px solid var(--rule); }
-  .photo img { width:100%; height:auto; }
-  .door-grid { display:grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-  @media (max-width:980px){ .door-grid{ grid-template-columns:1fr; } }
-  .door { border:1px solid var(--ink); background: var(--paper); padding: 24px; }
-  .door h3 { font-family: var(--font-display); font-weight:500; font-size:1.4rem; margin: 6px 0 8px; }
-  .door > p { color: var(--ink-soft); margin: 0 0 14px; }
-  .tag { font-family: var(--font-mono); font-size:0.74rem; padding:2px 8px; border:1px solid var(--pine); color: var(--pine); border-radius:2px; white-space:nowrap; }
-  .events .what b .tag { margin-left:8px; vertical-align:middle; }
-  .tag.paid { border-color: var(--rust); color: var(--rust); }
-  .door .ledger-row .label a { color: var(--ink); text-decoration-color: var(--rule); text-underline-offset:3px; }
-  .door .ledger-row .label small { display:block; color: var(--ink-soft); font-size:0.84rem; margin-top:2px; }
-  .note-line { font-size:0.86rem; color: var(--ink-soft); margin: 14px 0 0; }
-  .events .ledger-row { padding: 18px 0; gap: 20px; }
-  .events .when { font-family: var(--font-mono); font-size:0.82rem; color: var(--rust); min-width: 150px; }
-  .events .what { flex:1; }
-  .events .what b { font-family: var(--font-display); font-weight:500; font-size:1.1rem; display:block; }
-  .events .what span { color: var(--ink-soft); font-size:0.92rem; }
-  @media (max-width:760px){ .events .ledger-row{ flex-direction:column; gap:4px; } }
-  .quote { font-family: var(--font-display); font-style: italic; font-size: clamp(1.8rem, 3.6vw, 2.6rem); line-height:1.2; margin: 0 0 18px; max-width: 22ch; }
-  .thumbs { display:flex; gap:14px; margin: 22px 0 22px; flex-wrap:wrap; }
-  .thumbs img { width:150px; height:150px; object-fit:cover; border:1px solid var(--rule); }
-  .tier-card .btn { display:inline-block; }
-  .foot-cols { display:grid; grid-template-columns: repeat(3, auto); gap: 40px; justify-content:space-between; margin-bottom: 28px; }
-  @media (max-width:760px){ .foot-cols{ grid-template-columns:1fr 1fr; } }
-  .foot-cols h5 { font-family: var(--font-mono); font-size:0.74rem; color: var(--mono-mute); font-weight:400; margin:0 0 10px; }
-  .foot-cols a { display:block; color: var(--ink-soft); text-decoration:none; font-size:0.93rem; padding:3px 0; }
-  .foot-cols a:hover { color: var(--rust); }
-  .logo { display:flex; align-items:center; gap:10px; }
-  .logo-mark { width:36px; height:36px; border-radius:8px; flex:none; }
-  .logo-text { display:block; }
-  .logo-text span { color: var(--mono-mute); font-family: var(--font-mono); font-size: 0.62rem; display:block; letter-spacing: 0.08em; margin-top:2px; font-weight:400; }
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.row{display:grid;grid-template-columns:200px 1fr auto;gap:20px;padding:22px 0;border-top:1px solid var(--line)}
+.row h3{margin:0 0 4px;font-size:1.25rem}.row p{margin:0;color:var(--mute)}
+.stats{display:flex;flex-wrap:wrap;gap:36px;margin-top:28px}.stats b{display:block;font:700 2.4rem "Figtree",system-ui,sans-serif}
+.art{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px 0}
+.art img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:28px 0}
+.tier{border-top:1px solid var(--ink);padding-top:16px;display:flex;flex-direction:column;align-items:flex-start}
+.tier p{flex:1}
+.bar{display:flex;height:6px;margin:20px 0 8px}.bar i{background:var(--a);width:70%}.bar i+i{background:var(--b);width:20%}.bar i+i+i{background:var(--c);width:10%}
+footer{background:#14201d;color:#e8ecea;padding:48px 0}footer a{margin-right:18px;display:inline-block}
+@media(max-width:760px){.hero,.paths .w,.two,.tiers{grid-template-columns:1fr}.row{grid-template-columns:1fr;gap:6px}.paths a{padding:14px 0}.art{gap:8px}section{padding:52px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<header class="w"><nav>
+<a class="logo" href="https://sagelioncapital.org/">Sagelion</a>
+<a href="https://sagelioncapital.org/for-pmets.html">For PMETs</a>
+<a href="https://sagelioncapital.org/programmes.html">Programmes</a>
+<a href="https://sagelioncapital.org/exhibition.html">Exhibition</a>
+<a href="https://sagelioncapital.org/journal.html">Journal</a>
+<a href="https://sagelioncapital.org/mission.html">About</a>
+<a class="btn" href="#support">Fund a seat</a>
+</nav></header>
 
-<header class="site">
-  <div class="nav-inner">
-    <a class="logo" href="https://sagelioncapital.org/"><img class="logo-mark" src="https://sagelioncapital.org/public/apple-touch-icon.png" alt="" width="36" height="36"><span class="logo-text">Sagelion<span>AI EDUCATION &amp; ART STUDIO — SINGAPORE</span></span></a>
-    <nav class="links">
-      <a href="https://sagelioncapital.org/for-pmets.html">For PMETs</a>
-      <a href="https://sagelioncapital.org/programmes.html">Programmes</a>
-      <a href="https://sagelioncapital.org/exhibition.html">Exhibition</a>
-      <a href="https://sagelioncapital.org/journal.html">Journal</a>
-      <details class="about"><summary>About</summary>
-        <div class="menu">
-          <a href="https://sagelioncapital.org/mission.html">Mission</a>
-          <a href="https://sagelioncapital.org/studio.html">Studio</a>
-          <a href="https://sagelioncapital.org/leadership.html">Leadership</a>
-        </div>
-      </details>
-    </nav>
-    <a class="nav-cta" href="#support">Fund a seat →</a>
-  </div>
-</header>
+<main>
+<div class="hero"><div class="w">
+<h1>Steady yourself. Stay safe. Learn the tools.</h1>
+<p>Free talks and workshops in Singapore, mainly for PMETs who can feel restructuring getting closer. The deaf community, people with disabilities and young seniors are just as welcome. Donors cover the seat.</p>
+<a class="btn" href="#steady">See what’s on</a>
+</div></div>
+<section class="mission"><div class="w"><h2>We can’t stop the change. But nobody should have to meet it alone.</h2></div></section>
+<div class="paths"><div class="w">
+<a href="#steady"><h3>Steady yourself</h3><p>Talks for when work worries are wearing you down.</p></a>
+<a href="#safe"><h3>Stay safe</h3><p>Spot the fire risks in your home.</p></a>
+<a href="#learn"><h3>Learn the tools</h3><p>Hands-on AI workshops. No tech background needed.</p></a>
+</div></div>
 
-<main id="top">
+<section class="alt"><div class="w">
+<h2>Pick what you need today</h2>
+<div class="row" id="steady"><h3>Steady yourself</h3><div><p>Free talks by a physiotherapist and on art therapy. Dates to be announced. These are talks, not treatment, and don’t replace seeing a professional.</p></div><a href="mailto:contact@sagelioncapital.org?subject=Next%20talks">Tell me the dates</a></div>
+<div class="row" id="safe"><h3>Stay safe</h3><div><p>Free talk on fire safety at home: power banks, e-bikes, mobility scooters, the kitchen, and when to get out. Dates to be announced. In an emergency, call 995.</p></div><a href="mailto:contact@sagelioncapital.org?subject=Fire%20safety%20talk">Tell me the dates</a></div>
+<div class="row" id="learn"><h3>Learn the tools</h3><div><p>Free AI workshops where you leave with files and prompts you can use. <a href="https://sagelioncapital.org/programmes.html#operator">OPERATOR</a>, our 3-day Enterprise AI Certification, is paid.</p></div><div><a href="https://sagelioncapital.org/for-pmets.html">For PMETs</a><br><a href="https://sagelioncapital.org/programmes.html">For other groups</a></div></div>
+</div></section>
 
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <div class="kicker">A donor-funded studio, Singapore</div>
-        <h1 class="headline">Steady yourself. Stay safe. Learn the tools.</h1>
-        <p class="lede">Free talks and workshops to help ordinary people get ready for a fast-changing world: your body, your mind, your home, and your work. Mainly for PMETs in their 30s and 40s who can feel restructuring getting closer, and just as open to the deaf community, people with disabilities, and young seniors. No jargon, no sales pitch. Donors cover the seat.</p>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="#doors">See what's on</a>
-          <a class="btn btn-secondary" href="mailto:contact@sagelioncapital.org?subject=Next%20workshop">Get notified of open sessions</a>
-        </div>
-      </div>
-      <div class="receipt">
-        <div class="receipt-head">Sagelion — running total</div>
-        <div class="ledger-row"><span class="label">People trained, hands-on</span><span class="figure">~120</span></div>
-        <div class="ledger-row"><span class="label">Charged to community learners</span><span class="figure">S$0</span></div>
-        <div class="ledger-row"><span class="label">To overhead, ever</span><span class="figure">S$0</span></div>
-      </div>
-    </div>
-    <div class="wrap" style="margin-top:44px;">
-      <figure class="photo"><img src="https://sagelioncapital.org/assets/hero-new-1.jpg" alt="Sagelion workshop participants with certificates and a Singapore flag"></figure>
-    </div>
-  </section>
+<section><div class="w">
+<h2>Coming up</h2>
+<div class="row"><b>5–7 Jan 2027<br>9 AM–5 PM</b><div><h3>Train-the-Trainer, free</h3><p>For registered volunteers who want to help run our workshops.</p></div><a href="https://sagelioncapital.org/programmes.html#train">Details</a></div>
+<div class="row"><b>11–13 Mar 2027<br>9 AM–5 PM</b><div><h3>AI operator course, paid</h3><p>Building and connecting AI agents, with a final project and certification.</p></div><a href="https://sagelioncapital.org/programmes.html#operator">Details</a></div>
+<div class="row"><b>15–17 Mar 2027</b><div><h3>Children’s AI camp, paid</h3><p>Three days of hands-on AI for kids.</p></div><a href="https://sound-machine-minds.sagelioncapital.org/">Camp site</a></div>
+<div class="row"><b>Date to come</b><div><h3>Arts and mental wellness talk, free</h3><p>Learn to run hands-on arts sessions for young seniors, using dried flowers, trash art and upcycling.</p></div><a href="mailto:contact@sagelioncapital.org?subject=Arts%20%26%20mental%20wellness%20talk">Get notified</a></div>
+<div class="row"><b>Date to come</b><div><h3>Physiotherapist talk, free</h3><p>Simple ways to build strength, improve balance and lower the risk of falls.</p></div><a href="mailto:contact@sagelioncapital.org?subject=Next%20talks">Get notified</a></div>
+</div></section>
 
-  <hr class="rule">
+<div class="band"><div class="w"><div class="stats"><div><b>~120</b>people trained</div><div><b>S$0</b>charged to community learners</div><div><b>S$0</b>to overhead</div></div></div></div>
 
-  <section id="doors">
-    <div class="wrap">
-      <div class="section-tag">What we offer</div>
-      <h2>We can't stop the change. But nobody should have to meet it alone and unprepared.</h2>
-      <p style="max-width:56ch;color:var(--ink-soft);margin:-8px 0 28px;">Start with whichever door feels right. You don't have to use them all.</p>
-      <div class="door-grid">
+<section class="alt"><div class="w">
+<div>
+<h2>“Their eyes were open.”</h2>
+<p>A participant said this after our June workshop. He was a PMET in his 40s who came in worried and left with files, prompts and a small portfolio.</p>
+<p>Our 30 September workshop was free for everyone, thanks to the SG Partnerships Fund. <a href="https://sagelioncapital.org/journal/ai-workshop-pmets-oct-2026.html">Read the field notes</a></p>
 
-        <div class="door">
-          <span class="tag">Free</span>
-          <h3>Steady yourself</h3>
-          <p>An uncertain job market sits in the body as well as the head. These are short, free talks for people carrying that.</p>
-          <div class="ledger-row"><span class="label">Health talk by a physiotherapist<small>Dates and speaker to be announced</small></span></div>
-          <div class="ledger-row"><span class="label">Art therapy talk<small>Dates and speaker to be announced</small></span></div>
-          <p class="note-line">These are talks, not treatment, and they don't replace seeing a professional.</p>
-        </div>
+</div></div></section>
 
-        <div class="door">
-          <span class="tag">Free</span>
-          <h3>Stay safe</h3>
-          <p>Home fire risks have changed: power banks, e-bikes, mobility scooters. A free talk on spotting the risks at home.</p>
-          <div class="ledger-row"><span class="label">Fire safety at home<small>Common causes of home fires, charging devices safely, kitchen and electrical safety, and when to put a fire out and when to just get out. Dates to be announced.</small></span></div>
-          <p class="note-line">In an emergency, call 995.</p>
-        </div>
+<section><div class="w">
+<h2>Come for the paintings</h2>
+<p>Our next exhibition, <i>To AI or not AI</i>, is planned for the second half of 2027. Admission is free and 70% of proceeds go to charity.</p>
+<div class="art">
+<img src="https://sagelioncapital.org/assets/26-8-14/bush.png" alt="The Burning Bush, oil on canvas, 2026">
+<img src="https://sagelioncapital.org/assets/26-8-14/pool.png" alt="The Living Water, acrylic on paper, 2026">
+<img src="https://sagelioncapital.org/assets/art3.jpg" alt="Angel Fish, oil on canvas, 2017">
+</div>
+<a href="https://sagelioncapital.org/exhibition.html">See the exhibition</a> &nbsp; <a href="https://sagelioncapital.org/catalogue.html">Browse the catalogue</a>
+</div></section>
 
-        <div class="door">
-          <span class="tag">Free</span>
-          <h3>Learn the tools</h3>
-          <p>Hands-on AI workshops where you leave with files and prompts, not a slide deck. Built for people who don't think of themselves as tech people.</p>
-          <div class="ledger-row"><span class="label"><a href="https://sagelioncapital.org/for-pmets.html">Workshops for PMETs</a><small>Reading the risk, building a toolkit, a small portfolio</small></span><span class="tag">Free</span></div>
-          <div class="ledger-row"><span class="label"><a href="https://sagelioncapital.org/programmes.html">Workshops for the deaf community, people with disabilities, and young seniors</a></span><span class="tag">Free</span></div>
-          <div class="ledger-row"><span class="label"><a href="https://sagelioncapital.org/programmes.html#train">Train-the-Trainer</a><small>For volunteers who want to help run workshops. Next one: 5–7 January 2027.</small></span><span class="tag">Free</span></div>
-          <div class="ledger-row"><span class="label"><a href="https://sagelioncapital.org/programmes.html#operator">OPERATOR</a><small>Enterprise AI certification, 3 days</small></span><span class="tag paid">Paid</span></div>
-        </div>
+<section class="alt" id="support"><div class="w">
+<h2>Fund a seat</h2>
+<div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<p>70% workshop seats, 20% kits, captioning and ramps, 10% rooms and printing.</p>
+<div class="tiers">
+<div class="tier"><h3>S$10 Friend</h3><p>A workshop kit and a kopi for one person.</p><a class="btn" href="https://buy.stripe.com/fZueVd17u5Au5mU88z8Vi00">Give S$10</a></div>
+<div class="tier"><h3>S$100 Patron</h3><p>A full workshop seat for one learner.</p><a class="btn" href="https://buy.stripe.com/5kQ9ATdUg0ga5mU60r8Vi01">Give S$100</a></div>
+<div class="tier"><h3>Any amount</h3><p>Helps pay for a community night: venue, printing and more.</p><a class="btn" href="https://sagelioncapital.org/pay.html">Choose amount</a></div>
+</div>
+<h3>Or use PayNow</h3>
+<img src="https://sagelioncapital.org/assets/paynow-qr.jpg" alt="SAGELION CAPITAL PayNow QR code" width="220">
+</div></section>
 
-      </div>
-    </div>
-  </section>
-
-  <section id="events" class="alt">
-    <div class="wrap">
-      <div class="section-tag">Coming up</div>
-      <h2>Where we'll be next.</h2>
-      <div class="events">
-        <div class="ledger-row">
-          <div class="when">5–7 Jan 2027<br>Tue–Thu, 9 AM–5 PM</div>
-          <div class="what"><b>Train-the-Trainer Intensive <span class="tag">Free</span></b><span>Three full days, 9 AM to 5 PM, to get ready to help run our community workshops. Free for registered volunteers. No coding or AI background needed.</span></div>
-          <a href="https://sagelioncapital.org/programmes.html#train">Details →</a>
-        </div>
-        <div class="ledger-row">
-          <div class="when">11–13 Mar 2027<br>Thu–Sat, 9 AM–5 PM</div>
-          <div class="what"><b>AI operator course <span class="tag paid">Paid</span></b><span>Three full days, 9 AM to 5 PM — agent architecture, enterprise integration and multi-agent orchestration, finishing with a live capstone and certification.</span></div>
-          <a href="https://sagelioncapital.org/programmes.html">Details →</a>
-        </div>
-        <div class="ledger-row">
-          <div class="when">15–17 Mar 2027<br>Mon–Wed</div>
-          <div class="what"><b>Children AI camp <span class="tag paid">Paid</span></b><span>Three days of hands-on AI for kids, 15–17 March 2027. Fees and details are on the camp site.</span></div>
-          <a href="https://sagelioncapital.org/programmes.html#children-ai-camp">Camp details →</a>
-        </div>
-        <div class="ledger-row">
-          <div class="when">To be announced</div>
-          <div class="what"><b>Free arts &amp; mental wellness talk <span class="tag">Free</span></b><span>Train-the-trainer: community members learn to run warm, hands-on arts talks for young seniors — dried flowers, trash art and upcycling. Free and open — tell us you're interested and you'll hear first.</span></div>
-          <a href="mailto:contact@sagelioncapital.org?subject=Arts%20%26%20mental%20wellness%20talk">Get notified →</a>
-        </div>
-        <div class="ledger-row">
-          <div class="when">To be announced</div>
-          <div class="what"><b>Health talk by physiotherapist <span class="tag">Free</span></b><span>Interactive physio session on staying active and independent in our golden years — simple "physio secrets" to build strength, improve balance and reduce the risk of falls. Free and open to all — tell us you're interested and you'll hear first.</span></div>
-          <a href="mailto:contact@sagelioncapital.org?subject=Next%20talks">Get notified →</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="voice">
-    <div class="wrap">
-      <div class="section-tag">Why it matters</div>
-      <p class="quote">"Their eyes were open."</p>
-      <p style="max-width:58ch;color:var(--ink-soft);margin:0 0 14px;">That's what a participant said after our June workshop: a PMET in his 40s who came in worried and left with files, prompts, and a small portfolio he could point to. One seat, one Saturday morning, one person no longer left out of the conversation.</p>
-      <p style="max-width:58ch;color:var(--ink-soft);margin:0 0 14px;">Our third PMET workshop, on 30 September, was free for everyone in the room thanks to the SG Partnerships Fund. <a href="https://sagelioncapital.org/journal/ai-workshop-pmets-oct-2026.html">Read the field notes →</a></p>
-      <p style="margin:0;">Every funded seat is a chance at that moment. <a href="#support">Fund one →</a></p>
-    </div>
-  </section>
-
-  <section id="exhibition" class="alt">
-    <div class="wrap">
-      <div class="section-tag">The art</div>
-      <h2>Come for the paintings. Stay to find out what else we do.</h2>
-      <p style="max-width:62ch;color:var(--ink-soft);margin:-8px 0 0;">Our next exhibition, <i>To AI or not AI</i>, is planned for the second half of 2027: AI-inspired pieces and oil-on-canvas originals, with a corner where you can try the tools yourself. Admission is free and 70% of proceeds go to charity. Eighteen works are already on the books.</p>
-      <div class="thumbs">
-        <a href="https://sagelioncapital.org/exhibition.html"><img src="https://sagelioncapital.org/assets/26-8-14/bush.png" alt="The Burning Bush, oil on canvas, 2026"></a>
-        <a href="https://sagelioncapital.org/exhibition.html"><img src="https://sagelioncapital.org/assets/26-8-14/pool.png" alt="The Living Water, acrylic on paper, 2026"></a>
-        <a href="https://sagelioncapital.org/exhibition.html"><img src="https://sagelioncapital.org/assets/art3.jpg" alt="Angel Fish, oil on canvas, 2017"></a>
-      </div>
-      <div class="cta-row"><a class="btn btn-secondary" href="https://sagelioncapital.org/exhibition.html">See the exhibition</a><a class="btn btn-secondary" href="https://sagelioncapital.org/catalogue.html">Browse the catalogue</a></div>
-    </div>
-  </section>
-
-  <section id="support">
-    <div class="wrap">
-      <div class="section-tag">Fund a seat</div>
-      <h2>Where every dollar goes, plainly.</h2>
-      <table class="fund-table">
-        <tr class="fund-bar-row"><td>Workshop seats</td><td><div class="fund-bar-track"><div class="fund-bar-fill" style="width:70%"></div></div></td><td>70% — the seats themselves</td></tr>
-        <tr class="fund-bar-row"><td>Materials &amp; access</td><td><div class="fund-bar-track"><div class="fund-bar-fill" style="width:20%"></div></div></td><td>20% — kits, captioning, ramps</td></tr>
-        <tr class="fund-bar-row"><td>Venues &amp; exhibitions</td><td><div class="fund-bar-track"><div class="fund-bar-fill" style="width:10%"></div></div></td><td>10% — rooms, printing</td></tr>
-      </table>
-      <div class="tier-grid">
-        <div class="tier-card"><div class="amt">S$10</div><h4>Friend</h4><p>Covers a workshop kit and a kopi for one person.</p><a class="btn btn-secondary" href="https://buy.stripe.com/fZueVd17u5Au5mU88z8Vi00">Become a friend</a></div>
-        <div class="tier-card"><div class="amt">S$100</div><h4>Patron</h4><p>Pays for a full workshop seat for one learner.</p><a class="btn btn-secondary" href="https://buy.stripe.com/5kQ9ATdUg0ga5mU60r8Vi01">Become a patron</a></div>
-        <div class="tier-card"><div class="amt">Any</div><h4>Benefactor</h4><p>Underwrites a whole community night: venue, prints, the lot.</p><a class="btn btn-secondary" href="/pay.html">Become a benefactor</a></div>
-      </div>
-      <div id="pay-by-paynow" style="margin-top:36px;">
-        <h3 class="sub">Or pay any amount by PayNow</h3>
-        <p style="color:var(--ink-soft);">Scan the QR code with any banking app to contribute any amount.</p>
-        <img src="assets/paynow-qr.jpg" alt="SAGELION CAPITAL PayNow QR code" style="max-width:260px; border-radius:12px; display:block; margin:0 auto;" />
-      </div>
-    </div>
-  </section>
-
-  <section id="journal" class="alt">
-    <div class="wrap">
-      <div class="section-tag">Journal</div>
-      <h2>Notes from the work, updated when something's worth saying.</h2>
-      <div class="journal-list">
-        <div class="journal-item"><div class="date">30 SEP 2026</div><div><h3><a href="https://sagelioncapital.org/journal/ai-workshop-pmets-oct-2026.html" style="color:inherit;text-decoration:none;">Third AI workshop for PMETs</a></h3><p>About 15 people in the room, hands-on with OpenClaw, and past attendees back as volunteer facilitators.</p></div></div>
-        <div class="journal-item"><div class="date">06 AUG 2026</div><div><h3><a href="https://sagelioncapital.org/journal/tiktok-capcut-seniors.html" style="color:inherit;text-decoration:none;">TikTok &amp; CapCut with seniors at Care Corner Toa Payoh</a></h3><p>20+ seniors, one unplanned piano performance during the tea break, and a curriculum pilot for the Forward Deployed Engineer programme.</p></div></div>
-      </div>
-      <p style="margin-top:18px;"><a href="https://sagelioncapital.org/journal.html">All journal entries →</a></p>
-    </div>
-  </section>
-
+<section><div class="w">
+<h2>From the journal</h2>
+<div class="row"><b>30 Sep 2026</b><div><h3>Third AI workshop for PMETs</h3><p>About 15 people, hands-on with OpenClaw, with past attendees back as volunteers.</p></div><a href="https://sagelioncapital.org/journal/ai-workshop-pmets-oct-2026.html">Read</a></div>
+<div class="row"><b>6 Aug 2026</b><div><h3>TikTok and CapCut with seniors at Care Corner Toa Payoh</h3><p>20+ seniors and one surprise piano performance.</p></div><a href="https://sagelioncapital.org/journal/tiktok-capcut-seniors.html">Read</a></div>
+</div></section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <hr class="rule" style="margin-bottom:28px;">
-    <div class="foot-cols">
-      <div><h5>Learn</h5>
-        <a href="https://sagelioncapital.org/for-pmets.html">For PMETs</a>
-        <a href="https://sagelioncapital.org/programmes.html">Programmes</a>
-        <a href="https://sagelioncapital.org/programmes.html#train">Train-the-Trainer</a>
-        <a href="https://sagelioncapital.org/programmes.html#operator">OPERATOR</a>
-        <a href="https://sagelioncapital.org/sadeaf-workshop.html">SaDeaf workshop</a>
-        <a href="https://sound-machine-minds.sagelioncapital.org/">Children AI Camp</a></div>
-      <div><h5>The art</h5>
-        <a href="https://sagelioncapital.org/exhibition.html">Exhibition</a>
-        <a href="https://sagelioncapital.org/catalogue.html">Catalogue</a>
-        <a href="https://sagelioncapital.org/studio.html">Studio</a>
-        <a href="https://sagelioncapital.org/journal.html">Journal</a></div>
-      <div><h5>About</h5>
-        <a href="https://sagelioncapital.org/mission.html">Mission</a>
-        <a href="https://sagelioncapital.org/leadership.html">Leadership</a>
-        <a href="#support">Fund a seat</a></div>
-    </div>
-    <div class="foot-grid">
-      <div>
-        <div class="logo" style="margin-bottom:6px;">Sagelion</div>
-        <div class="fine">AI-inspired art, education, and events — SageLion Capital Ltd.</div>
-      </div>
-      <div class="fine">Crafted with care — Thorne 🌒</div>
-    </div>
-  </div>
-</footer>
-
+<footer><div class="w">
+<p><a href="https://sagelioncapital.org/studio.html">Studio</a><a href="https://sagelioncapital.org/leadership.html">Leadership</a><a href="https://sagelioncapital.org/mission.html">Mission</a><a href="https://sagelioncapital.org/sadeaf-workshop.html">SaDeaf workshop</a><a href="mailto:contact@sagelioncapital.org">contact@sagelioncapital.org</a></p>
+<p>AI-inspired art, education, and events — SageLion Capital Ltd.<br>Crafted with care — Thorne 🌒</p>
+</div></footer>
 </body>
 </html>
