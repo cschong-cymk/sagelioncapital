@@ -110,6 +110,11 @@ nav .nav-cta{display:inline-block;background:var(--ink);color:var(--bg);padding:
 .hero-figure figcaption{font-size:.75rem;color:var(--mute);margin-top:10px}
 .hero-img-block + .hero-img-block{margin-top:18px}
 .sub{font-weight:700;margin:28px 0 10px}
+.article-video{width:100%;border-radius:6px;margin:28px 0;border:1px solid var(--line);display:block}
+.video-trio{display:grid;gap:24px;margin:28px 0}
+.video-trio figure{margin:0}
+.video-trio video{width:100%;border:1px solid var(--line);border-radius:6px}
+.video-trio figcaption{font-size:.78rem;color:var(--mute);margin-top:8px}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .article-body{max-width:680px}
 .article-body p{color:var(--mute);margin-bottom:18px}
